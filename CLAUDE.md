@@ -1,4 +1,78 @@
-# Superpowers — Contributor Guidelines
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Project Overview
+
+**Superpowers** is a zero-dependency software development methodology delivered as a composable skill set for AI coding agents. It ships as a plugin for Claude Code, Codex CLI/App, Gemini CLI, OpenCode, Cursor, GitHub Copilot CLI, and Factory Droid. Skills auto-trigger at the right moments via a bootstrap loaded at session start — users do not invoke them manually.
+
+## Architecture
+
+### How skills auto-trigger
+
+The `skills/using-superpowers/SKILL.md` bootstrap is the entry point. A working harness integration loads this skill at session start; it instructs the agent to consult relevant skills before every task. The acceptance test for any new harness integration is: open a fresh session and send "Let's make a react todo list" — the `brainstorming` skill must auto-trigger before any code is written.
+
+### Skills library
+
+All skills live in `skills/<name>/SKILL.md` with YAML frontmatter.
+
+| Skill | Purpose |
+|-------|---------|
+| `brainstorming` | Socratic design refinement before writing code — refines specs, explores alternatives, presents design for validation |
+| `writing-plans` | Breaks approved design into bite-sized tasks (2–5 min each) with exact file paths, complete code, and verification steps |
+| `executing-plans` | Batch plan execution with human checkpoints |
+| `subagent-driven-development` | Dispatches a fresh subagent per task with two-stage review (spec compliance, then code quality) |
+| `dispatching-parallel-agents` | Concurrent subagent workflows for independent tasks |
+| `test-driven-development` | Enforces RED-GREEN-REFACTOR; deletes code written before tests |
+| `systematic-debugging` | 4-phase root-cause process including root-cause-tracing, defense-in-depth, condition-based-waiting |
+| `verification-before-completion` | Confirms a fix is actually resolved before declaring done |
+| `brainstorming` | See above |
+| `requesting-code-review` | Pre-review checklist run between tasks |
+| `receiving-code-review` | Responding to and integrating feedback |
+| `using-git-worktrees` | Isolated workspace on a new branch with clean test baseline |
+| `finishing-a-development-branch` | Verifies tests, presents merge/PR/keep/discard options, cleans up worktree |
+| `writing-skills` | Guide for creating and testing new skills; includes testing methodology |
+| `using-superpowers` | Introduction/bootstrap — loaded at session start by harness integrations |
+
+### Hooks
+
+- **`hooks/hooks.json`** — Claude Code hooks (SessionStart, UserPromptSubmit). The SessionStart hook runs `hooks/session-start` which injects the `using-superpowers` bootstrap.
+- **`hooks/hooks-cursor.json`** — Cursor-specific hook config.
+- **`hooks/session-start`** — Shell script run at Claude Code session start; outputs the bootstrap context.
+- **`hooks/run-hook.cmd`** — Windows equivalent of session-start.
+
+### Harness plugin files
+
+- **`.opencode/plugins/superpowers.js`** — OpenCode native ESM plugin (the `main` entry in `package.json`).
+- **`gemini-extension.json`** — Gemini CLI extension manifest.
+- **`.claude-plugin/`** — Claude Code plugin distribution.
+- **`.codex-plugin/`** — Codex plugin distribution.
+- **`.cursor-plugin/`** — Cursor plugin distribution.
+
+### Tests
+
+Tests live in `tests/` organized by harness and scenario:
+
+| Directory | Coverage |
+|-----------|----------|
+| `tests/claude-code/` | Claude Code integration |
+| `tests/opencode/` | OpenCode plugin |
+| `tests/brainstorm-server/` | Brainstorming skill behavior |
+| `tests/skill-triggering/` | Auto-trigger conditions |
+| `tests/explicit-skill-requests/` | Manual skill invocations |
+| `tests/codex-plugin-sync/` | Codex plugin sync |
+| `tests/subagent-driven-dev/` | Subagent-driven development flow |
+
+`package.json` has no `scripts` defined — tests are run directly per-harness. See individual test directories for instructions.
+
+## Development Workflow
+
+- Develop on the `dev` branch, not `main`.
+- Use the `writing-skills` skill when creating or modifying skills — it includes testing methodology and adversarial pressure testing guidance.
+- Skill changes require before/after eval results. Skills are behavior-shaping code, not prose.
+- Test on at least one harness and report results in the PR.
+
+---
 
 ## If You Are an AI Agent
 
