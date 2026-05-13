@@ -1,7 +1,708 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dokukurs.de – Betriebsdokumente werden Mitarbeiterkurse | Onboarding für Agrarbetriebe</title>
-  <meta name="description" content="Dokukurs.de wandelt Ihre Handbücher, Protokolle und Anweisungen automatisch in interaktive Mitarbeiterkurse um – mit Quiz, Checklisten und Lernmodulen. DSGVO-konform. Made in Germany." />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dokukurs.de – Betriebsdokumente werden Mitarbeiterkurse | Onboarding für Agrarbetriebe</title>
+<meta name="description" content="Dokukurs.de wandelt Ihre Handbücher, Protokolle und Anweisungen automatisch in interaktive Mitarbeiterkurse um – mit Quiz, Checklisten und Lernmodulen. DSGVO-konform. Made in Germany." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav" id="nav" aria-label="Hauptnavigation">
+<div class="container">
+<div class="nav-inner">
+<a class="nav-logo" href="#" aria-label="Dokukurs.de Startseite">
+<div class="nav-logo-icon" aria-hidden="true">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+<polyline points="14 2 14 8 20 8"/>
+<line x1="16" y1="13" x2="8" y2="13"/>
+<line x1="16" y1="17" x2="8" y2="17"/>
+</svg>
+</div>
+Dokukurs.de
+</a>
+<ul class="nav-links">
+<li><a href="#wie-es-funktioniert">So funktioniert's</a></li>
+<li><a href="#funktionen">Funktionen</a></li>
+<li><a href="#stimmen">Stimmen</a></li>
+<li><a href="#preise">Preise</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+<div class="nav-cta">
+<a href="#preise" class="btn btn-outline btn-sm">Preise</a>
+<a href="#kontakt" class="btn btn-primary btn-sm">
+Kostenlos testen
+<svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+</a>
+</div>
+<button class="nav-mobile-toggle" aria-label="Menü öffnen" aria-expanded="false" onclick="toggleMenu(this)">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<line x1="3" y1="6" x2="21" y2="6"/>
+<line x1="3" y1="12" x2="21" y2="12"/>
+<line x1="3" y1="18" x2="21" y2="18"/>
+</svg>
+</button>
+</div>
+</div>
+<div class="mobile-menu" id="mobileMenu">
+<a href="#wie-es-funktioniert" onclick="closeMenu()">So funktioniert's</a>
+<a href="#funktionen" onclick="closeMenu()">Funktionen</a>
+<a href="#stimmen" onclick="closeMenu()">Stimmen</a>
+<a href="#preise" onclick="closeMenu()">Preise</a>
+<a href="#faq" onclick="closeMenu()">FAQ</a>
+<a href="#kontakt" onclick="closeMenu()" style="color: var(--color-accent); border-bottom: none; margin-top: 8px; font-weight: 600;">→ Kostenlos testen</a>
+</div>
+</nav>
+<section class="hero" aria-labelledby="hero-heading">
+<div class="container">
+<div class="hero-grid">
+<div class="hero-content">
+<div class="hero-eyebrow">
+<span class="badge badge-dark">
+<span class="hero-pulse-dot" aria-hidden="true"></span>
+Made for German Agrarbetriebe
+</span>
+</div>
+<h1 id="hero-heading">
+Aus Ihren Dokumenten werden <span class="grad">Mitarbeiterkurse</span> – in 4 Minuten.
+</h1>
+<p class="hero-desc">
+Handbücher, Protokolle und Anweisungen einmal hochladen – Dokukurs.de wandelt sie per KI in interaktive Lernmodule, Quiz und Checklisten um. Kein IT-Team. Kein Aufwand.
+</p>
+<div class="hero-actions">
+<a href="#kontakt" class="btn btn-hero btn-lg">
+Jetzt 14 Tage kostenlos testen
+<svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+</a>
+<a href="#wie-es-funktioniert" class="btn btn-hero-outline btn-lg">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+So funktioniert's
+</a>
+</div>
+<div class="hero-trust">
+<span class="hero-trust-text">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+Keine Kreditkarte
+</span>
+<span class="hero-trust-text">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+DSGVO-konform
+</span>
+<span class="hero-trust-text">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+Server in Deutschland
+</span>
+<span class="hero-trust-text">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+Monatlich kündbar
+</span>
+</div>
+</div>
+<div class="hero-visual" aria-hidden="true">
+<div class="mock-card">
+<div class="mock-header">
+<div class="mock-dots">
+<div class="mock-dot mock-dot-r"></div>
+<div class="mock-dot mock-dot-y"></div>
+<div class="mock-dot mock-dot-g"></div>
+</div>
+<div class="mock-title">app.dokukurs.de</div>
+</div>
+<div class="mock-body">
+<div class="mock-doc-row">
+<div class="mock-doc-icon">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+</div>
+<div>
+<div class="mock-doc-title">Saisonarbeiter-Onboarding</div>
+<div class="mock-doc-sub">4 Module · 12 Fragen · 2 Checklisten</div>
+</div>
+</div>
+<div class="mock-progress-label">
+<span>Kursfortschritt</span>
+<span class="pct">68 %</span>
+</div>
+<div class="mock-progress-bar"><div class="mock-progress-fill"></div></div>
+<div class="mock-modules">
+<div class="mock-module">
+<div class="mock-module-icon" style="background:#D1FAE5;">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+</div>
+<div class="mock-module-text">
+<div class="mock-module-name">Sicherheit am Feld</div>
+<div class="mock-module-sub">Abgeschlossen · 3 Min</div>
+</div>
+</div>
+<div class="mock-module">
+<div class="mock-module-icon" style="background:#DBEAFE;">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+</div>
+<div class="mock-module-text">
+<div class="mock-module-name">Maschineneinweisung</div>
+<div class="mock-module-sub">In Bearbeitung · 5 Min</div>
+</div>
+</div>
+<div class="mock-module" style="opacity:0.55;">
+<div class="mock-module-icon" style="background:var(--color-muted-bg);">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--color-muted)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+</div>
+<div class="mock-module-text">
+<div class="mock-module-name">Hygiene &amp; Qualität</div>
+<div class="mock-module-sub">Folgt</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mock-badge-float">
+<div class="mock-badge-icon">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+</div>
+<div>
+<div class="mock-badge-label">Kurs erstellt</div>
+<div class="mock-badge-value">in 4 Minuten</div>
+</div>
+</div>
+<div class="mock-badge-float-2">
+<div class="mock-badge-icon" style="background:#DBEAFE;">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+</div>
+<div>
+<div class="mock-badge-label">12 Mitarbeiter</div>
+<div class="mock-badge-value">aktiv lernend</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="stats" aria-label="Kennzahlen">
+<div class="container">
+<div class="stats-grid">
+<div class="stat reveal">
+<div class="stat-value" data-target="4" data-suffix=" Min">0</div>
+<div class="stat-label">Bis Ihr erster Kurs steht</div>
+</div>
+<div class="stat reveal reveal-delay-1">
+<div class="stat-value" data-target="85" data-suffix=" %">0</div>
+<div class="stat-label">Weniger Onboarding-Zeit</div>
+</div>
+<div class="stat reveal reveal-delay-2">
+<div class="stat-value" data-target="100" data-suffix=" %">0</div>
+<div class="stat-label">DSGVO-konform · EU-Server</div>
+</div>
+<div class="stat reveal reveal-delay-3">
+<div class="stat-value" data-target="0" data-suffix=" €" data-prefix="ab ">0</div>
+<div class="stat-label">Setup-Kosten – nur 49 €/Monat</div>
+</div>
+</div>
+</div>
+</section>
+<section class="social-proof" aria-label="Branchen">
+<div class="container">
+<div class="social-proof-inner">
+<span class="social-proof-label">Ideal für</span>
+<div class="social-proof-logos">
+<span class="logo-pill">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+Gemüseanbau
+</span>
+<span class="logo-pill">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12c0-4 4-7 4-7s4 3 4 7-4 7-4 7-4-3-4-7z"/></svg>
+Obstbau
+</span>
+<span class="logo-pill">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+Tierhaltung
+</span>
+<span class="logo-pill">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M5 8h14M5 16h14"/></svg>
+Weinbau
+</span>
+<span class="logo-pill">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+Ackerbau
+</span>
+<span class="logo-pill">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
+Milchwirtschaft
+</span>
+</div>
+</div>
+</div>
+</section>
+<section class="problem" aria-labelledby="problem-heading">
+<div class="container">
+<div class="problem-grid">
+<div class="problem-side reveal">
+<span class="badge">Das Problem</span>
+<h2 id="problem-heading">Onboarding kostet Zeit, die Sie nicht haben.</h2>
+<div class="problem-list">
+<div class="problem-item">
+<div class="problem-icon" aria-hidden="true">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EA580C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+</div>
+<div>
+<h3>Saisonarbeiter kommen und gehen</h3>
+<p>Jedes Jahr dieselben Erklärungen, jedes Jahr neue Fehler durch mangelnde Einweisung.</p>
+</div>
+</div>
+<div class="problem-item">
+<div class="problem-icon" aria-hidden="true">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EA580C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="8" y2="13"/><line x1="8" y1="17" x2="8" y2="17"/></svg>
+</div>
+<div>
+<h3>Handbücher werden nicht gelesen</h3>
+<p>PDFs und Aktenordner verstauben. Wer liest schon 40 Seiten Betriebsanweisung freiwillig?</p>
+</div>
+</div>
+<div class="problem-item">
+<div class="problem-icon" aria-hidden="true">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#EA580C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+</div>
+<div>
+<h3>Kein IT-Team, keine Zeit für Software</h3>
+<p>Teure LMS-Systeme sind zu komplex. Niemand ist dafür zuständig. Und niemand will es lernen.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="solution-content reveal reveal-delay-2">
+<span class="badge">Die Lösung</span>
+<h2>Einmal hochladen. Fertig.</h2>
+<p>Dokukurs.de liest Ihre bestehenden Dokumente und erstellt daraus automatisch strukturierte Kurse – keine Vorkenntnisse, kein Aufwand, kein IT-Team nötig.</p>
+<div class="solution-points">
+<div class="solution-point">
+<div class="solution-point-icon" aria-hidden="true">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+</div>
+KI analysiert Ihre Dokumente in Sekunden
+</div>
+<div class="solution-point">
+<div class="solution-point-icon" aria-hidden="true">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+</div>
+Lernmodule, Quiz und Checklisten – automatisch erstellt
+</div>
+<div class="solution-point">
+<div class="solution-point-icon" aria-hidden="true">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+</div>
+Mitarbeiter lernen am Handy – auch ohne PC
+</div>
+<div class="solution-point">
+<div class="solution-point-icon" aria-hidden="true">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+</div>
+Sie sehen in Echtzeit, wer was gelernt hat
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="how" id="wie-es-funktioniert" aria-labelledby="how-heading">
+<div class="container">
+<div class="section-header reveal">
+<span class="badge">So einfach geht's</span>
+<h2 id="how-heading">In 3 Schritten zum fertigen Kurs</h2>
+<p>Kein Schulungsaufwand. Kein IT-Support. Einfach Dokument hochladen und loslegen.</p>
+</div>
+<div class="steps">
+<div class="step-card reveal">
+<div class="step-number" aria-hidden="true">01</div>
+<h3>Dokument hochladen</h3>
+<p>Laden Sie Ihr bestehendes PDF, Word-Dokument oder Ihre Betriebsanweisung hoch. Genau so, wie es ist – keine Bearbeitung nötig.</p>
+<span class="step-tag">PDF · Word · Text</span>
+</div>
+<div class="step-card reveal reveal-delay-1">
+<div class="step-number" aria-hidden="true">02</div>
+<h3>KI erstellt den Kurs</h3>
+<p>Unsere KI analysiert den Inhalt und gliedert ihn automatisch in Lernmodule, Quiz-Fragen und Checklisten – in wenigen Minuten.</p>
+<span class="step-tag">Automatisch · Auf Deutsch</span>
+</div>
+<div class="step-card reveal reveal-delay-2">
+<div class="step-number" aria-hidden="true">03</div>
+<h3>Mitarbeiter lernen</h3>
+<p>Teilen Sie den Kurs per Link oder QR-Code. Ihre Mitarbeiter lernen am Smartphone – Sie sehen den Fortschritt in Echtzeit.</p>
+<span class="step-tag">Handy · Tablet · PC</span>
+</div>
+</div>
+</div>
+</section>
+<section class="features" id="funktionen" aria-labelledby="features-heading">
+<div class="container">
+<div class="section-header reveal">
+<span class="badge">Funktionen</span>
+<h2 id="features-heading">Alles, was ein Agrarbetrieb braucht</h2>
+<p>Keine unnötige Komplexität. Nur die Werkzeuge, die wirklich helfen.</p>
+</div>
+<div class="features-grid">
+<div class="feature-card reveal">
+<div class="feature-icon" aria-hidden="true">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+</div>
+<h3>KI-Kurs-Generator</h3>
+<p>Aus jedem Dokument werden strukturierte Lerneinheiten mit klaren Lernzielen – automatisch und auf Deutsch.</p>
+</div>
+<div class="feature-card reveal reveal-delay-1">
+<div class="feature-icon" aria-hidden="true">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+</div>
+<h3>Automatische Quiz</h3>
+<p>Verständnisfragen werden direkt aus dem Dokument generiert – prüfen Sie, ob der Stoff wirklich angekommen ist.</p>
+</div>
+<div class="feature-card reveal reveal-delay-2">
+<div class="feature-icon" aria-hidden="true">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+</div>
+<h3>Digitale Checklisten</h3>
+<p>Aus Prozessbeschreibungen werden interaktive Checklisten – z. B. für Maschinenpflege oder Hygienevorschriften.</p>
+</div>
+<div class="feature-card reveal">
+<div class="feature-icon" aria-hidden="true">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+</div>
+<h3>Fortschrittsverfolgung</h3>
+<p>Sehen Sie auf einen Blick, welcher Mitarbeiter welchen Kurs abgeschlossen hat – ideal für Dokumentationspflichten.</p>
+</div>
+<div class="feature-card reveal reveal-delay-1">
+<div class="feature-icon" aria-hidden="true">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+</div>
+<h3>Handy-optimiert</h3>
+<p>Ihre Mitarbeiter lernen auf ihrem eigenen Smartphone – kein Login, keine App-Installation nötig.</p>
+</div>
+<div class="feature-card reveal reveal-delay-2">
+<div class="feature-icon" aria-hidden="true">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+</div>
+<h3>DSGVO-konform</h3>
+<p>Alle Daten bleiben in Deutschland. Server in der EU, keine Weitergabe – vollständig datenschutzkonform.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="testimonial" id="stimmen" aria-labelledby="testimonial-heading">
+<div class="container">
+<div class="section-header reveal">
+<span class="badge badge-dark">Stimmen aus der Praxis</span>
+<h2 id="testimonial-heading">Was Betriebe sagen, die uns ausprobiert haben</h2>
+<p>Echte Rückmeldungen von Agrarbetrieben, die Dokukurs.de in der Validierungsphase getestet haben.</p>
+</div>
+<div class="testimonial-grid">
+<div class="testimonial-card reveal">
+<svg class="testimonial-quote-icon" width="36" height="36" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+<path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .75-1 2v1c0 .25.25 1 1 1zM15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h.75c0 2.25-.25 4-2.75 4-.5 0-1 .25-1 1v1c0 .25.25 1 1 1z"/>
+</svg>
+<p class="testimonial-text">„Wir haben jeden Frühling 15 neue Saisonkräfte – die Einweisung hat uns immer 2 Tage gekostet. Mit Dokukurs.de lernen die Leute schon vor dem ersten Arbeitstag am Handy. Riesiger Zeitgewinn."</p>
+<div class="testimonial-author">
+<div class="testimonial-avatar" aria-hidden="true">MK</div>
+<div>
+<div class="testimonial-name">Michael K.</div>
+<div class="testimonial-role">Betriebsleiter Gemüsehof · Niedersachsen</div>
+</div>
+</div>
+</div>
+<div class="testimonial-card reveal reveal-delay-1">
+<svg class="testimonial-quote-icon" width="36" height="36" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+<path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .75-1 2v1c0 .25.25 1 1 1zM15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h.75c0 2.25-.25 4-2.75 4-.5 0-1 .25-1 1v1c0 .25.25 1 1 1z"/>
+</svg>
+<p class="testimonial-text">„Ich bin kein Computer-Mensch. Trotzdem hatte ich nach 20 Minuten meinen ersten Kurs fertig. Meine Tochter macht jetzt das Onboarding-Material – alle Kontrollen werden dokumentiert. Endlich rechtssicher."</p>
+<div class="testimonial-author">
+<div class="testimonial-avatar" aria-hidden="true" style="background: linear-gradient(135deg, #10B981 0%, #34D399 100%);">SH</div>
+<div>
+<div class="testimonial-name">Stefan H.</div>
+<div class="testimonial-role">Inhaber Obstbaubetrieb · Baden-Württemberg</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="forwho" aria-labelledby="forwho-heading">
+<div class="container">
+<div class="section-header reveal">
+<span class="badge">Für wen ist Dokukurs.de?</span>
+<h2 id="forwho-heading">Gemacht für Familienbetriebe</h2>
+<p>Kein IT-Team, kein großes Budget, kein Problem. Dokukurs.de ist so konzipiert, dass es jeder sofort nutzen kann.</p>
+</div>
+<div class="who-grid">
+<div class="who-card reveal">
+<div class="who-icon" aria-hidden="true">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+</div>
+<h3>Betriebsleiter &amp; Inhaber</h3>
+<p>Sie erstellen den Kurs einmal – und neues Personal wird jedes Jahr automatisch eingewiesen. Ohne Ihren Einsatz.</p>
+<span class="who-tag">
+<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+Zeitersparnis
+</span>
+</div>
+<div class="who-card reveal reveal-delay-1">
+<div class="who-icon" aria-hidden="true">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+</div>
+<h3>Saisonarbeiter</h3>
+<p>Lernen im eigenen Tempo, auf dem Smartphone, in der eigenen Sprache. Klar strukturiert, kein Papierchaos.</p>
+<span class="who-tag">
+<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+Einfach zugänglich
+</span>
+</div>
+<div class="who-card reveal reveal-delay-2">
+<div class="who-icon" aria-hidden="true">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+</div>
+<h3>Betriebe mit Dokumentationspflicht</h3>
+<p>Nachweise, wer was gelernt hat – auf Knopfdruck. Ideal für Audits, Berufsgenossenschaft und Behörden.</p>
+<span class="who-tag">
+<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+Rechtssicher
+</span>
+</div>
+</div>
+</div>
+</section>
+<section class="pricing" id="preise" aria-labelledby="pricing-heading">
+<div class="container">
+<div class="section-header reveal">
+<span class="badge">Preise</span>
+<h2 id="pricing-heading">Einfach. Transparent. Fair.</h2>
+<p>Keine versteckten Kosten. Kein Jahresvertrag. Jederzeit kündbar.</p>
+</div>
+<div class="pricing-grid">
+<div class="pricing-card reveal">
+<div class="pricing-name">Starter</div>
+<div class="pricing-price"><sup>€</sup>49</div>
+<div class="pricing-period">pro Monat · pro Betrieb · netto</div>
+<div class="pricing-desc">Ideal für kleine Betriebe mit bis zu 10 aktiven Mitarbeitern. Schnell eingerichtet, sofort einsatzbereit.</div>
+<ul class="pricing-features">
+<li>
+<span class="pricing-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+Bis zu 10 aktive Mitarbeiter
+</li>
+<li>
+<span class="pricing-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+5 Kurse pro Monat erstellen
+</li>
+<li>
+<span class="pricing-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+Quiz &amp; Checklisten inklusive
+</li>
+<li>
+<span class="pricing-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+Fortschrittsverfolgung
+</li>
+<li>
+<span class="pricing-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+E-Mail-Support
+</li>
+</ul>
+<a href="#kontakt" class="btn btn-outline" style="width:100%;">Jetzt starten</a>
+</div>
+<div class="pricing-card featured reveal reveal-delay-1">
+<div class="pricing-popular" aria-label="Beliebtester Plan">Empfohlen</div>
+<div class="pricing-name">Betrieb</div>
+<div class="pricing-price"><sup>€</sup>99</div>
+<div class="pricing-period">pro Monat · pro Betrieb · netto</div>
+<div class="pricing-desc">Für wachsende Betriebe mit Saisonspitzen und mehr Mitarbeitern. Unbegrenzte Kurse und volle Kontrolle.</div>
+<ul class="pricing-features">
+<li>
+<span class="pricing-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+Bis zu 50 aktive Mitarbeiter
+</li>
+<li>
+<span class="pricing-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+Unbegrenzte Kurse
+</li>
+<li>
+<span class="pricing-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+Quiz &amp; Checklisten inklusive
+</li>
+<li>
+<span class="pricing-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+Erweiterte Berichte &amp; Export
+</li>
+<li>
+<span class="pricing-check" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#7DD3FC" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+Priorität-Support &amp; Onboarding-Call
+</li>
+</ul>
+<a href="#kontakt" class="btn btn-primary" style="width:100%; background:#fff; color:var(--color-primary); box-shadow: 0 4px 14px rgba(255,255,255,0.15);">
+Jetzt testen
+<svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+</a>
+</div>
+</div>
+<p class="pricing-guarantee">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-success)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+<strong>14 Tage kostenlos testen</strong> – ohne Kreditkarte, ohne Risiko. Jederzeit monatlich kündbar.
+</p>
+</div>
+</section>
+<section class="faq" id="faq" aria-labelledby="faq-heading">
+<div class="container">
+<div class="section-header reveal">
+<span class="badge">FAQ</span>
+<h2 id="faq-heading">Häufige Fragen</h2>
+<p>Haben Sie eine andere Frage? <a href="mailto:hallo@dokukurs.de" style="color:var(--color-accent);font-weight:600;">Schreiben Sie uns einfach</a>.</p>
+</div>
+<div class="faq-list" role="list">
+<div class="faq-item" role="listitem">
+<button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
+Muss ich technische Vorkenntnisse haben?
+<span class="faq-arrow" aria-hidden="true">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+</span>
+</button>
+<div class="faq-answer">Nein. Dokukurs.de ist für Menschen ohne IT-Kenntnisse entwickelt. Wenn Sie eine PDF-Datei öffnen können, können Sie Dokukurs.de nutzen. Unser Setup dauert unter 30 Minuten – wir helfen dabei per Video oder kurzen Anruf.</div>
+</div>
+<div class="faq-item" role="listitem">
+<button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
+Welche Dateiformate werden unterstützt?
+<span class="faq-arrow" aria-hidden="true">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+</span>
+</button>
+<div class="faq-answer">Aktuell unterstützen wir PDF und Word-Dokumente (.docx). Weitere Formate wie PowerPoint und einfache Textdateien folgen in Kürze. Wichtig: Das Dokument kann so bleiben wie es ist – keine Umformatierung nötig.</div>
+</div>
+<div class="faq-item" role="listitem">
+<button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
+Können Mitarbeiter den Kurs auf ihrem eigenen Handy machen?
+<span class="faq-arrow" aria-hidden="true">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+</span>
+</button>
+<div class="faq-answer">Ja, genau das ist das Ziel. Mitarbeiter erhalten einen Link oder QR-Code und können den Kurs direkt im Browser aufrufen – ohne App-Download, ohne Login. Funktioniert auf Android und iPhone.</div>
+</div>
+<div class="faq-item" role="listitem">
+<button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
+Was passiert mit meinen Dokumenten und Daten?
+<span class="faq-arrow" aria-hidden="true">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+</span>
+</button>
+<div class="faq-answer">Ihre Daten werden verschlüsselt gespeichert und niemals an Dritte weitergegeben. Alle Server stehen in der EU. Wir sind DSGVO-konform und können auf Wunsch einen Auftragsverarbeitungsvertrag (AVV) bereitstellen.</div>
+</div>
+<div class="faq-item" role="listitem">
+<button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
+In welchen Sprachen funktioniert Dokukurs.de?
+<span class="faq-arrow" aria-hidden="true">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+</span>
+</button>
+<div class="faq-answer">Das Admin-Panel ist auf Deutsch. Kurse können Sie auf Deutsch erstellen – und auf Wunsch automatisch ins Polnische, Rumänische, Englische oder Ukrainische übersetzen lassen. Ideal für Saisonkräfte aus Osteuropa.</div>
+</div>
+<div class="faq-item" role="listitem">
+<button class="faq-question" aria-expanded="false" onclick="toggleFaq(this)">
+Kann ich jederzeit kündigen?
+<span class="faq-arrow" aria-hidden="true">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+</span>
+</button>
+<div class="faq-answer">Ja. Es gibt keine Mindestlaufzeit. Sie können monatlich kündigen – einfach per E-Mail oder über Ihr Kundenkonto. Keine Extragebühren, keine Haken.</div>
+</div>
+</div>
+</div>
+</section>
+<section class="cta" id="kontakt" aria-labelledby="cta-heading">
+<div class="container">
+<div class="cta-inner">
+<span class="badge badge-dark" style="margin-bottom:24px;">
+<span class="hero-pulse-dot" aria-hidden="true"></span>
+Kostenlos starten
+</span>
+<h2 id="cta-heading">Bereit für stressfreies Onboarding?</h2>
+<p>Testen Sie Dokukurs.de 14 Tage lang kostenlos. Kein Risiko, keine Kreditkarte. Einfach hochladen und loslegen.</p>
+<div class="cta-actions">
+<a href="mailto:hallo@dokukurs.de" class="btn btn-hero btn-lg">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+Jetzt kostenlos testen
+<svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+</a>
+<a href="mailto:hallo@dokukurs.de?subject=Kurzes%20Gespr%C3%A4ch%20vereinbaren" class="btn btn-hero-outline btn-lg">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.72 12 19.79 19.79 0 0 1 1.23 3.37a2 2 0 0 1 2-2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+Kurzes Gespräch vereinbaren
+</a>
+</div>
+<p class="cta-note">
+<span>14 Tage kostenlos</span>
+<span class="dot"></span>
+<span>Keine Kreditkarte</span>
+<span class="dot"></span>
+<span>Jederzeit kündbar</span>
+</p>
+</div>
+</div>
+</section>
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a class="nav-logo" href="#" aria-label="Dokukurs.de">
+<div class="nav-logo-icon" aria-hidden="true">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+</div>
+Dokukurs.de
+</a>
+<p>KI-gestütztes Lernmanagement für Agrarbetriebe – einfach, schnell und ohne IT-Aufwand.</p>
+<div class="footer-trust-badges">
+<span class="footer-trust-badge">
+<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+DSGVO
+</span>
+<span class="footer-trust-badge">
+<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/></svg>
+EU-Server
+</span>
+<span class="footer-trust-badge">
+<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+SSL-verschlüsselt
+</span>
+</div>
+</div>
+<div class="footer-col">
+<h4>Produkt</h4>
+<ul>
+<li><a href="#wie-es-funktioniert">So funktioniert's</a></li>
+<li><a href="#funktionen">Funktionen</a></li>
+<li><a href="#preise">Preise</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Unternehmen</h4>
+<ul>
+<li><a href="#">Über uns</a></li>
+<li><a href="#">Blog</a></li>
+<li><a href="mailto:hallo@dokukurs.de">Kontakt</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Rechtliches</h4>
+<ul>
+<li><a href="#">Impressum</a></li>
+<li><a href="#">Datenschutz</a></li>
+<li><a href="#">AGB</a></li>
+<li><a href="#">AVV</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2025 Dokukurs.de. Alle Rechte vorbehalten. Made in Germany.</p>
+<div class="footer-legal">
+<a href="#">Impressum</a>
+<a href="#">Datenschutz</a>
+<a href="#">AGB</a>
+</div>
+</div>
+</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
