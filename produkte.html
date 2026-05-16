@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produkte – Bäckerei Wolf</title>
+  <meta name="description" content="Unsere Backwaren: frische Brote, Brötchen, Kuchen und Baguettes aus Handwerkskunst. Täglich frisch gebacken bei Bäckerei Wolf in Homberg (Ohm)." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">Bäckerei Wolf<span>Homberg (Ohm)</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Startseite</a></li>
+      <li><a href="produkte.html">Produkte</a></li>
+      <li><a href="ueber-uns.html">Über uns</a></li>
+      <li><a href="oeffnungszeiten.html">Öffnungszeiten</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+      <li><a href="impressum.html">Impressum</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-drawer">
+    <a href="index.html">Startseite</a>
+    <a href="produkte.html">Produkte</a>
+    <a href="ueber-uns.html">Über uns</a>
+    <a href="oeffnungszeiten.html">Öffnungszeiten</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="impressum.html">Impressum</a>
+  </div>
+</nav>
+
+<section class="products-hero">
+  <div>
+    <span class="section-label">Täglich frisch</span>
+    <h1 class="section-title light" style="font-size:clamp(2rem,5vw,3.5rem);">Unsere Backwaren</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <!-- Featured Slider -->
+    <div class="product-slider-wrap reveal">
+      <div class="product-slider-track">
+        <div class="product-slide">
+          <div class="product-slide-img">🍞</div>
+          <div class="product-slide-text">
+            <h3>Unsere Sauerteigbrote</h3>
+            <p>Langsam und schonend geführt – unser Sauerteig verleiht jedem Brot seinen unverwechselbaren Geschmack und eine herrlich krachende Kruste. Natürlich, ohne künstliche Zusätze.</p>
+            <a href="#" class="btn btn-outline">Mehr entdecken</a>
+          </div>
+        </div>
+        <div class="product-slide">
+          <div class="product-slide-img">🥐</div>
+          <div class="product-slide-text">
+            <h3>Frische Brötchen</h3>
+            <p>Knusprig außen, weich innen – unsere Brötchen kommen täglich ab 5:30 Uhr frisch aus dem Ofen. In vielen Variationen: klassisch, Körner, Sesam, Laugen und mehr.</p>
+            <a href="#" class="btn btn-outline">Mehr entdecken</a>
+          </div>
+        </div>
+        <div class="product-slide">
+          <div class="product-slide-img">🎂</div>
+          <div class="product-slide-text">
+            <h3>Torten &amp; Feingebäck</h3>
+            <p>Ob Geburtstag, Hochzeit oder ein besonderer Anlass – unsere Konditoreiwaren werden individuell und mit Liebe zum Detail gefertigt. Bestellen Sie Ihre Wunschtorte!</p>
+            <a href="kontakt.html" class="btn btn-outline">Jetzt bestellen</a>
+          </div>
+        </div>
+      </div>
+      <button class="slider-arrow prev ps-prev" aria-label="Zurück">&#8592;</button>
+      <button class="slider-arrow next ps-next" aria-label="Weiter">&#8594;</button>
+    </div>
+
+    <!-- Category Filter -->
+    <div class="reveal">
+      <div class="category-tabs">
+        <button class="tab-btn active" data-cat="all">Alle</button>
+        <button class="tab-btn" data-cat="brot">Brote</button>
+        <button class="tab-btn" data-cat="broetchen">Brötchen</button>
+        <button class="tab-btn" data-cat="kuchen">Kuchen &amp; Torten</button>
+        <button class="tab-btn" data-cat="baguette">Baguettes</button>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid">
+      <div class="product-card reveal" data-cat="brot">
+        <div class="product-card-img">🍞</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Sauerteigbrot</div>
+          <p class="product-card-desc">Klassisches Roggensauerteigbrot mit langer Teigführung und kräftiger Kruste.</p>
+          <span class="product-card-tag">Brot</span>
+        </div>
+      </div>
+      <div class="product-card reveal reveal-delay-1" data-cat="brot">
+        <div class="product-card-img">🫓</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Vollkornbrot</div>
+          <p class="product-card-desc">Saftiges Vollkornbrot aus frisch gemahlenem Getreide – gesund und köstlich.</p>
+          <span class="product-card-tag">Brot</span>
+        </div>
+      </div>
+      <div class="product-card reveal reveal-delay-2" data-cat="brot">
+        <div class="product-card-img">🌾</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Dinkelbrot</div>
+          <p class="product-card-desc">Leicht nussiges Dinkelbrot – eine bekömmliche Alternative für Brotgenießer.</p>
+          <span class="product-card-tag">Brot</span>
+        </div>
+      </div>
+      <div class="product-card reveal" data-cat="broetchen">
+        <div class="product-card-img">🥖</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Klassische Brötchen</div>
+          <p class="product-card-desc">Knusprige Weißbrötchen, täglich frisch gebacken – der perfekte Morgenstart.</p>
+          <span class="product-card-tag">Brötchen</span>
+        </div>
+      </div>
+      <div class="product-card reveal reveal-delay-1" data-cat="broetchen">
+        <div class="product-card-img">🌰</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Körnerbrötchen</div>
+          <p class="product-card-desc">Mit Sonnenblumenkernen, Sesam und Leinsamen – vollwertig und aromatisch.</p>
+          <span class="product-card-tag">Brötchen</span>
+        </div>
+      </div>
+      <div class="product-card reveal reveal-delay-2" data-cat="broetchen">
+        <div class="product-card-img">🥨</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Laugenbrötchen</div>
+          <p class="product-card-desc">Goldbraun gebackene Laugenbrötchen mit grobem Salz – ein Klassiker.</p>
+          <span class="product-card-tag">Brötchen</span>
+        </div>
+      </div>
+      <div class="product-card reveal" data-cat="kuchen">
+        <div class="product-card-img">🎂</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Sahnetorte</div>
+          <p class="product-card-desc">Luftige Böden mit frischer Schlagsahne und saisonalen Früchten – hausgemacht.</p>
+          <span class="product-card-tag">Kuchen</span>
+        </div>
+      </div>
+      <div class="product-card reveal reveal-delay-1" data-cat="kuchen">
+        <div class="product-card-img">🍰</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Käsekuchen</div>
+          <p class="product-card-desc">Cremiger Quark-Käsekuchen nach Hausrezept – saftig und einfach unwiderstehlich.</p>
+          <span class="product-card-tag">Kuchen</span>
+        </div>
+      </div>
+      <div class="product-card reveal reveal-delay-2" data-cat="kuchen">
+        <div class="product-card-img">🍩</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Plunderteilchen</div>
+          <p class="product-card-desc">Feines Blätterteiggebäck mit Vanillepudding, Früchten oder Mohn – täglich frisch.</p>
+          <span class="product-card-tag">Feingebäck</span>
+        </div>
+      </div>
+      <div class="product-card reveal" data-cat="baguette">
+        <div class="product-card-img">🥖</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Klassisches Baguette</div>
+          <p class="product-card-desc">Knusprige Kruste, lockere Krume – unser Baguette nach französischer Tradition.</p>
+          <span class="product-card-tag">Baguette</span>
+        </div>
+      </div>
+      <div class="product-card reveal reveal-delay-1" data-cat="baguette">
+        <div class="product-card-img">🌿</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Kräuterbaguette</div>
+          <p class="product-card-desc">Mit mediteranen Kräutern verfeinert – ideal zum Grillen und als Beilage.</p>
+          <span class="product-card-tag">Baguette</span>
+        </div>
+      </div>
+      <div class="product-card reveal reveal-delay-2" data-cat="brot">
+        <div class="product-card-img">🏠</div>
+        <div class="product-card-body">
+          <div class="product-card-title">Toastbrot</div>
+          <p class="product-card-desc">Weiches, frisches Toastbrot – perfekt für das tägliche Frühstück und Sandwiches.</p>
+          <span class="product-card-tag">Brot</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>Bäckerei Wolf</h3>
+      <div style="font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--wheat);opacity:0.6;">Homberg (Ohm)</div>
+      <p>Frisches Brot, Brötchen und Gebäck in Handwerksqualität – täglich für Sie gebacken.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Startseite</a></li>
+        <li><a href="produkte.html">Produkte</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="oeffnungszeiten.html">Öffnungszeiten</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="impressum.html">Impressum</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <ul>
+        <li><a href="#">Berliner Str. 2, 35315 Homberg</a></li>
+        <li><a href="tel:06633268">06633 268</a></li>
+        <li><a href="mailto:wolf.max.homberg@gmail.com">wolf.max.homberg@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Bäckerei Wolf Homberg (Ohm)</span>
+    <a href="impressum.html">Impressum</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
